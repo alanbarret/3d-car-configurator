@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Nissan Patrol 2024 Back View -->
+  
+  <style>
+    .body { fill: #e8e8e8; }
+    .body-dark { fill: #d0d0d0; }
+    .body-shadow { fill: #b8b8b8; }
+  </style>
+  
+  <!-- Main Body Shell -->
+  <g id="body-panels">
+    <!-- Roof -->
+    <path class="body" d="M240,80 L560,80 L580,100 L590,120 L210,120 L220,100 Z"/>
+    
+    <!-- Roof spoiler -->
+    <path d="M250,75 L550,75 L560,82 L240,82 Z" fill="#1a1a1a"/>
+    
+    <!-- C-Pillar Left -->
+    <path class="body" d="M210,120 L235,120 L190,185 L165,185 Z"/>
+    
+    <!-- C-Pillar Right -->
+    <path class="body" d="M565,120 L590,120 L635,185 L610,185 Z"/>
+    
+    <!-- Rear Quarter Panel Left -->
+    <path class="body" d="M100,185 L190,185 L190,380 L100,380 L85,320 L85,245 Z"/>
+    
+    <!-- Rear Quarter Panel Right -->
+    <path class="body" d="M610,185 L700,185 L715,245 L715,320 L700,380 L610,380 Z"/>
+    
+    <!-- Tailgate Upper -->
+    <path class="body" d="M190,185 L610,185 L620,200 L180,200 Z"/>
+    
+    <!-- Tailgate Main -->
+    <path class="body" d="M180,260 L620,260 L620,370 L180,370 Z"/>
+    
+    <!-- Rear Bumper -->
+    <path class="body-dark" d="M100,400 L700,400 L720,430 L80,430 Z"/>
+    
+    <!-- Bumper Lower -->
+    <path class="body-shadow" d="M120,430 L680,430 L700,470 L100,470 Z"/>
+    
+    <!-- Bumper diffuser left -->
+    <path class="body-dark" d="M140,440 L280,440 L280,465 L130,465 Z"/>
+    
+    <!-- Bumper diffuser right -->
+    <path class="body-dark" d="M520,440 L660,440 L670,465 L520,465 Z"/>
+  </g>
+  
+  <!-- Rear Window -->
+  <g id="rear-window" fill="#1a1a2e">
+    <path d="M200,130 L600,130 L625,185 L175,185 Z"/>
+  </g>
+  
+  <!-- Tail Lights -->
+  <g id="taillights">
+    <!-- Left tail light housing -->
+    <path d="M105,220 L175,220 L175,360 L105,360 L90,340 L90,240 Z" fill="#1a0000" stroke="#333" stroke-width="2"/>
+    <!-- Left tail light red -->
+    <path d="M110,230 L170,230 L170,300 L110,300 Z" fill="#cc0000"/>
+    <!-- Left tail light indicator -->
+    <path d="M110,305 L170,305 L170,325 L110,325 Z" fill="#ffaa00"/>
+    <!-- Left tail light reverse -->
+    <path d="M110,330 L170,330 L170,350 L110,350 Z" fill="#ffffff"/>
+    
+    <!-- Right tail light housing -->
+    <path d="M625,220 L695,220 L710,240 L710,340 L695,360 L625,360 Z" fill="#1a0000" stroke="#333" stroke-width="2"/>
+    <!-- Right tail light red -->
+    <path d="M630,230 L690,230 L690,300 L630,300 Z" fill="#cc0000"/>
+    <!-- Right tail light indicator -->
+    <path d="M630,305 L690,305 L690,325 L630,325 Z" fill="#ffaa00"/>
+    <!-- Right tail light reverse -->
+    <path d="M630,330 L690,330 L690,350 L630,350 Z" fill="#ffffff"/>
+    
+    <!-- Light bar connecting tail lights -->
+    <rect x="175" y="225" width="450" height="8" fill="#660000"/>
+  </g>
+  
+  <!-- NISSAN text -->
+  <g id="nissan-text" transform="translate(400, 250)">
+    <text text-anchor="middle" font-size="24" font-weight="bold" fill="#666" font-family="Arial" letter-spacing="12">PATROL</text>
+  </g>
+  
+  <!-- Nissan Logo -->
+  <g id="nissan-logo" transform="translate(400, 205)">
+    <circle r="18" fill="#ccc" stroke="#888" stroke-width="2"/>
+    <text y="4" text-anchor="middle" font-size="6" font-weight="bold" fill="#333">NISSAN</text>
+  </g>
+  
+  <!-- License Plate Area -->
+  <g id="plate-area">
+    <rect x="300" y="300" width="200" height="60" rx="5" fill="#f5f5f5" stroke="#999" stroke-width="2"/>
+    <text x="400" y="340" text-anchor="middle" font-size="20" font-weight="bold" fill="#333">PATROL</text>
+  </g>
+  
+  <!-- Exhaust tips -->
+  <g id="exhaust" fill="#444" stroke="#222" stroke-width="2">
+    <ellipse cx="200" cy="465" rx="30" ry="12"/>
+    <ellipse cx="600" cy="465" rx="30" ry="12"/>
+  </g>
+  
+  <!-- Rear reflectors -->
+  <g id="reflectors" fill="#cc0000">
+    <rect x="290" y="440" width="40" height="8" rx="2"/>
+    <rect x="470" y="440" width="40" height="8" rx="2"/>
+  </g>
+  
+  <!-- Wheels -->
+  <g id="wheels">
+    <!-- Left wheel -->
+    <ellipse cx="180" cy="520" rx="70" ry="25" fill="#1a1a1a"/>
+    <ellipse cx="180" cy="520" rx="55" ry="20" fill="#333"/>
+    <ellipse cx="180" cy="520" rx="30" ry="11" fill="#666"/>
+    
+    <!-- Right wheel -->
+    <ellipse cx="620" cy="520" rx="70" ry="25" fill="#1a1a1a"/>
+    <ellipse cx="620" cy="520" rx="55" ry="20" fill="#333"/>
+    <ellipse cx="620" cy="520" rx="30" ry="11" fill="#666"/>
+  </g>
+  
+  <!-- Rear wiper -->
+  <line x1="400" y1="140" x2="400" y2="175" stroke="#333" stroke-width="4"/>
+  <line x1="380" y1="175" x2="420" y2="175" stroke="#333" stroke-width="3"/>
+</svg>

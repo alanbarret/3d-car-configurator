@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <!-- Nissan Patrol 2024 Front View -->
+  
+  <!-- Background (transparent) -->
+  
+  <!-- Body color class for dynamic coloring -->
+  <style>
+    .body { fill: #e8e8e8; }
+    .body-dark { fill: #d0d0d0; }
+    .body-shadow { fill: #b8b8b8; }
+  </style>
+  
+  <!-- Main Body Shell -->
+  <g id="body-panels">
+    <!-- Roof -->
+    <path class="body" d="M250,95 L550,95 L570,115 L585,130 L215,130 L230,115 Z"/>
+    
+    <!-- Hood -->
+    <path class="body" d="M175,220 L625,220 L640,250 L650,290 L150,290 L160,250 Z"/>
+    <path class="body-dark" d="M200,230 L600,230 L610,250 L190,250 Z"/>
+    
+    <!-- Left Fender -->
+    <path class="body" d="M95,290 L175,290 L175,400 L140,420 L95,420 L80,380 L80,320 Z"/>
+    <path class="body-shadow" d="M95,350 L140,350 L140,400 L95,400 Z"/>
+    
+    <!-- Right Fender -->
+    <path class="body" d="M625,290 L705,290 L720,320 L720,380 L705,420 L660,420 L625,400 L625,290 Z"/>
+    <path class="body-shadow" d="M660,350 L705,350 L705,400 L660,400 Z"/>
+    
+    <!-- A-Pillar Left -->
+    <path class="body" d="M215,130 L230,130 L200,195 L180,195 Z"/>
+    
+    <!-- A-Pillar Right -->
+    <path class="body" d="M570,130 L585,130 L620,195 L600,195 Z"/>
+    
+    <!-- Front Bumper Upper -->
+    <path class="body" d="M140,400 L660,400 L680,430 L120,430 Z"/>
+    
+    <!-- Bumper Lower Left -->
+    <path class="body-dark" d="M100,450 L250,450 L250,490 L90,490 L80,470 Z"/>
+    
+    <!-- Bumper Lower Right -->
+    <path class="body-dark" d="M550,450 L700,450 L720,470 L710,490 L550,490 Z"/>
+    
+    <!-- Bumper Center Lower -->
+    <path class="body-shadow" d="M250,470 L550,470 L550,495 L250,495 Z"/>
+  </g>
+  
+  <!-- Windows (black/dark) -->
+  <g id="windows" fill="#1a1a2e">
+    <!-- Windshield -->
+    <path d="M205,140 L595,140 L615,195 L185,195 Z"/>
+  </g>
+  
+  <!-- Grille (black) -->
+  <g id="grille" fill="#0a0a0a">
+    <rect x="220" y="295" width="360" height="90" rx="8"/>
+    <!-- Grille pattern -->
+    <g stroke="#2a2a2a" stroke-width="2" fill="none">
+      <line x1="260" y1="300" x2="260" y2="380"/>
+      <line x1="300" y1="300" x2="300" y2="380"/>
+      <line x1="340" y1="300" x2="340" y2="380"/>
+      <line x1="380" y1="300" x2="380" y2="380"/>
+      <line x1="420" y1="300" x2="420" y2="380"/>
+      <line x1="460" y1="300" x2="460" y2="380"/>
+      <line x1="500" y1="300" x2="500" y2="380"/>
+      <line x1="540" y1="300" x2="540" y2="380"/>
+    </g>
+  </g>
+  
+  <!-- Headlights -->
+  <g id="headlights">
+    <!-- Left headlight -->
+    <path d="M100,280 L200,270 L200,370 L100,380 Z" fill="#f0f0f0" stroke="#333" stroke-width="2"/>
+    <path d="M110,290 L190,282 L190,360 L110,368 Z" fill="#e0e8f0"/>
+    <!-- DRL Left -->
+    <path d="M115,295 L185,288 L185,310 L115,316 Z" fill="#fffde0" stroke="#ccc" stroke-width="1"/>
+    
+    <!-- Right headlight -->
+    <path d="M600,270 L700,280 L700,380 L600,370 Z" fill="#f0f0f0" stroke="#333" stroke-width="2"/>
+    <path d="M610,282 L690,290 L690,368 L610,360 Z" fill="#e0e8f0"/>
+    <!-- DRL Right -->
+    <path d="M615,288 L685,295 L685,316 L615,310 Z" fill="#fffde0" stroke="#ccc" stroke-width="1"/>
+  </g>
+  
+  <!-- Nissan Logo -->
+  <g id="nissan-logo" transform="translate(400, 255)">
+    <circle r="25" fill="#ccc" stroke="#888" stroke-width="2"/>
+    <text y="5" text-anchor="middle" font-size="8" font-weight="bold" fill="#333">NISSAN</text>
+  </g>
+  
+  <!-- Fog lights -->
+  <g id="foglights" fill="#e8e8e8" stroke="#666" stroke-width="1">
+    <rect x="130" y="435" width="80" height="25" rx="5"/>
+    <rect x="590" y="435" width="80" height="25" rx="5"/>
+  </g>
+  
+  <!-- Lower air intake -->
+  <rect x="280" y="430" width="240" height="35" rx="5" fill="#1a1a1a"/>
+  
+  <!-- Wheels -->
+  <g id="wheels">
+    <!-- Left wheel -->
+    <ellipse cx="180" cy="520" rx="70" ry="25" fill="#1a1a1a"/>
+    <ellipse cx="180" cy="520" rx="55" ry="20" fill="#333"/>
+    <ellipse cx="180" cy="520" rx="30" ry="11" fill="#666"/>
+    
+    <!-- Right wheel -->
+    <ellipse cx="620" cy="520" rx="70" ry="25" fill="#1a1a1a"/>
+    <ellipse cx="620" cy="520" rx="55" ry="20" fill="#333"/>
+    <ellipse cx="620" cy="520" rx="30" ry="11" fill="#666"/>
+  </g>
+  
+  <!-- Side mirrors -->
+  <g id="mirrors">
+    <ellipse cx="120" cy="200" rx="20" ry="30" class="body" stroke="#666" stroke-width="1"/>
+    <ellipse cx="680" cy="200" rx="20" ry="30" class="body" stroke="#666" stroke-width="1"/>
+  </g>
+  
+  <!-- PATROL badge -->
+  <g id="patrol-badge" transform="translate(400, 500)">
+    <rect x="-50" y="-12" width="100" height="24" rx="3" fill="#f0f0f0" stroke="#999" stroke-width="1"/>
+    <text y="5" text-anchor="middle" font-size="14" font-weight="bold" fill="#333" font-family="Arial">PATROL</text>
+  </g>
+</svg>

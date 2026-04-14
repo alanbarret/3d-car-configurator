@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bodyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#e5e7eb"/>
+      <stop offset="50%" style="stop-color:#d1d5db"/>
+      <stop offset="100%" style="stop-color:#9ca3af"/>
+    </linearGradient>
+    <linearGradient id="windowGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e3a5f"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="800" height="500" fill="#1f2937"/>
+  
+  <!-- Car Body - Main shape -->
+  <path d="M100 350 L120 280 L180 220 L280 180 L520 180 L620 220 L680 280 L700 350 L700 380 L100 380 Z" 
+        fill="url(#bodyGradient)" stroke="#6b7280" stroke-width="2"/>
+  
+  <!-- Hood -->
+  <path d="M150 280 L250 220 L550 220 L650 280 L650 300 L150 300 Z" 
+        fill="url(#bodyGradient)" stroke="#6b7280" stroke-width="1"/>
+  
+  <!-- Windshield -->
+  <path d="M200 220 L280 160 L520 160 L600 220 Z" 
+        fill="url(#windowGradient)" stroke="#374151" stroke-width="2"/>
+  
+  <!-- Grille -->
+  <rect x="250" y="300" width="300" height="60" rx="5" fill="#1f2937" stroke="#374151" stroke-width="2"/>
+  <line x1="280" y1="300" x2="280" y2="360" stroke="#374151" stroke-width="2"/>
+  <line x1="320" y1="300" x2="320" y2="360" stroke="#374151" stroke-width="2"/>
+  <line x1="360" y1="300" x2="360" y2="360" stroke="#374151" stroke-width="2"/>
+  <line x1="400" y1="300" x2="400" y2="360" stroke="#374151" stroke-width="2"/>
+  <line x1="440" y1="300" x2="440" y2="360" stroke="#374151" stroke-width="2"/>
+  <line x1="480" y1="300" x2="480" y2="360" stroke="#374151" stroke-width="2"/>
+  <line x1="520" y1="300" x2="520" y2="360" stroke="#374151" stroke-width="2"/>
+  
+  <!-- Headlights -->
+  <ellipse cx="180" cy="300" rx="40" ry="30" fill="#fef3c7" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="180" cy="300" rx="25" ry="18" fill="#fef9c3"/>
+  <ellipse cx="620" cy="300" rx="40" ry="30" fill="#fef3c7" stroke="#374151" stroke-width="2"/>
+  <ellipse cx="620" cy="300" rx="25" ry="18" fill="#fef9c3"/>
+  
+  <!-- Fog lights -->
+  <ellipse cx="160" cy="360" rx="20" ry="15" fill="#e5e7eb" stroke="#374151" stroke-width="1"/>
+  <ellipse cx="640" cy="360" rx="20" ry="15" fill="#e5e7eb" stroke="#374151" stroke-width="1"/>
+  
+  <!-- Bumper -->
+  <rect x="100" y="370" width="600" height="30" rx="5" fill="#374151"/>
+  
+  <!-- License plate area -->
+  <rect x="330" y="375" width="140" height="40" rx="3" fill="#f3f4f6" stroke="#6b7280" stroke-width="1"/>
+  
+  <!-- Wheels -->
+  <circle cx="200" cy="420" r="50" fill="#1f2937" stroke="#374151" stroke-width="3"/>
+  <circle cx="200" cy="420" r="35" fill="#374151"/>
+  <circle cx="200" cy="420" r="20" fill="#6b7280"/>
+  <circle cx="200" cy="420" r="8" fill="#9ca3af"/>
+  
+  <circle cx="600" cy="420" r="50" fill="#1f2937" stroke="#374151" stroke-width="3"/>
+  <circle cx="600" cy="420" r="35" fill="#374151"/>
+  <circle cx="600" cy="420" r="20" fill="#6b7280"/>
+  <circle cx="600" cy="420" r="8" fill="#9ca3af"/>
+  
+  <!-- Side mirrors -->
+  <ellipse cx="130" cy="230" rx="15" ry="25" fill="url(#bodyGradient)" stroke="#6b7280" stroke-width="1"/>
+  <ellipse cx="670" cy="230" rx="15" ry="25" fill="url(#bodyGradient)" stroke="#6b7280" stroke-width="1"/>
+  
+  <!-- Roof -->
+  <path d="M280 160 L300 120 L500 120 L520 160" fill="url(#bodyGradient)" stroke="#6b7280" stroke-width="1"/>
+  
+  <!-- NISSAN text -->
+  <text x="400" y="340" text-anchor="middle" fill="#9ca3af" font-size="18" font-weight="bold" font-family="Arial">NISSAN</text>
+  
+  <!-- PATROL text -->
+  <text x="400" y="250" text-anchor="middle" fill="#6b7280" font-size="12" font-family="Arial">PATROL</text>
+</svg>
